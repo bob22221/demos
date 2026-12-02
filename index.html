@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="uk">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex">
+  <title>Демо-сайти</title>
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>✨</text></svg>">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@500;700;800&display=swap" rel="stylesheet">
+  <style>
+    * { box-sizing: border-box; }
+    body { margin: 0; font-family: "Manrope", system-ui, sans-serif; color: #1C1C22; background: #F6F6F9; -webkit-font-smoothing: antialiased; }
+    .wrap { max-width: 960px; margin: 0 auto; padding: 48px 20px 64px; }
+    h1 { margin: 0; font-size: clamp(32px, 6vw, 48px); letter-spacing: -0.03em; }
+    .lead { margin: 10px 0 32px; color: #55555F; font-size: 17px; }
+    .grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(260px, 1fr)); gap: 14px; }
+    .demo {
+      display: flex; gap: 14px; align-items: center; padding: 16px; border-radius: 20px; background: #fff; border: 1px solid #ECEAF0;
+      text-decoration: none; color: inherit; transition: transform .2s, box-shadow .2s;
+    }
+    .demo:hover { transform: translateY(-3px); box-shadow: 0 12px 30px -14px rgba(20,20,40,.25); }
+    .demo__icon { flex: 0 0 auto; display: grid; place-items: center; width: 60px; height: 60px; border-radius: 16px; font-size: 32px; background: linear-gradient(135deg, var(--a), var(--b)); }
+    .demo strong { display: block; font-size: 17px; }
+    .demo span { display: block; font-size: 14px; color: #8A8A94; }
+    .demo em { display: inline-block; margin-top: 4px; font-style: normal; font-size: 12px; font-weight: 700; padding: 2px 8px; border-radius: 999px; background: #F1F1F5; color: #55555F; }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <h1>Демо-сайти</h1>
+    <p class="lead">Приклади односторінкових сайтів для бізнесів у Дергачах. Ціни й меню — приблизні, для демонстрації.</p>
+    <div class="grid">
+      <a class="demo" href="top/"><span class="demo__icon" style="--a:#FFE8E2;--b:#FFC9BB">🍕</span><span><strong>Кафе-бар «ТОП»</strong><span>Піца, бургери, доставка</span><em>cafe</em></span></a>
+      <a class="demo" href="avto-ssha/"><span class="demo__icon" style="--a:#E6EBFF;--b:#C5D0FF">🛞</span><span><strong>«Авто з США»</strong><span>Шиномонтаж, мийка, СТО</span><em>auto</em></span></a>
+      <a class="demo" href="ridni-dental/"><span class="demo__icon" style="--a:#DDF5F3;--b:#B5E9E4">🦷</span><span><strong>«Рідні Дентал»</strong><span>Родинна стоматологія</span><em>dental</em></span></a>
+      <a class="demo" href="happy-smile/"><span class="demo__icon" style="--a:#E3F5FE;--b:#B5E6FB">😁</span><span><strong>Happy Smile</strong><span>Стоматологія</span><em>dental</em></span></a>
+      <a class="demo" href="buket/"><span class="demo__icon" style="--a:#FFE6EF;--b:#FFC6DA">🌷</span><span><strong>buketdergachi</strong><span>Доставка квітів</span><em>flowers</em></span></a>
+      <a class="demo" href="https://bob22221.github.io/cafe-lemon/"><span class="demo__icon" style="--a:#FFF6CC;--b:#FFE27A">🍋</span><span><strong>Кафе «Лимон»</strong><span>Домашня кухня</span><em>окремий сайт</em></span></a>
+    </div>
+  </div>
+</body>
+</html>
